@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Manual Override | AI Field Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0a0a0a; color: #e5e5e5; }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        .cyber-red { color: #ff003c; border-color: #ff003c; }
+        .mint-green { color: #00ff9d; }
+        .override-active .ai-layer { opacity: 0.3; filter: blur(1px); }
+        .human-layer { display: none; }
+        .override-active .human-layer { display: block; position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
+    </style>
+</head>
+<body class="p-8">
+
+    <nav class="flex justify-between items-center mb-16 border-b border-white/10 pb-4">
+        <h1 class="text-2xl font-black tracking-tighter uppercase italic">Manual<span class="cyber-red">Override</span></h1>
+        <div class="flex gap-8 mono text-xs uppercase tracking-widest text-white/50">
+            <a href="#" class="hover:mint-green">Dossiers</a>
+            <a href="#" class="hover:mint-green">The Audit</a>
+            <a href="#" class="hover:mint-green text-white border border-white px-2">Download Checklist</a>
+        </div>
+    </nav>
+
+    <header class="max-w-4xl mb-24">
+        <p class="mono mint-green text-sm mb-4 tracking-widest uppercase">// SPRING 2026 FIELD RESEARCH</p>
+        <h2 class="text-7xl font-black leading-none mb-6">WHERE AI ENDS AND <span class="underline decoration-cyber-red">DESIGN BEGINS.</span></h2>
+        <p class="text-xl text-white/60 max-w-2xl">Testing 6 models on UI logic to find the precision gap. Use the toggle below to reveal the human intelligence required to fix machine failure.</p>
+    </header>
+
+    <section class="mb-32">
+        <div class="flex justify-between items-end mb-6">
+            <h3 class="mono text-sm uppercase tracking-tighter">Case Study 04: UI Logic Test</h3>
+            <button onclick="document.getElementById('mockup').classList.toggle('override-active')" class="bg-cyber-red text-white font-bold px-6 py-3 rounded-full hover:bg-white hover:text-black transition-all uppercase text-sm tracking-widest">
+                Apply Human Touch
+            </button>
+        </div>
+
+        <div id="mockup" class="relative bg-zinc-900 border border-white/10 rounded-xl overflow-hidden p-12 transition-all duration-500">
+            <div class="ai-layer space-y-8">
+                <div class="h-8 w-48 bg-mint-green/20 rounded"></div>
+                <div class="grid grid-cols-3 gap-4">
+                    <div class="h-32 bg-zinc-800 rounded border border-mint-green/30 p-4 mono text-[10px] mint-green">SCREEN_01: DASHBOARD</div>
+                    <div class="h-32 bg-zinc-800 rounded border border-mint-green/30 p-4 mono text-[10px] mint-green">SCREEN_02: SETTINGS</div>
+                    <div class="h-32 bg-zinc-800 rounded border border-mint-green/30 p-4 mono text-[10px] mint-green">SCREEN_03: PROFILE</div>
+                </div>
+                <div class="h-4 w-full bg-zinc-800 rounded"></div>
+                <div class="h-4 w-2/3 bg-zinc-800 rounded"></div>
+            </div>
+
+            <div class="human-layer p-12">
+                <div class="absolute top-10 left-10 cyber-red border-2 border-dashed p-2 rotate-[-2deg] text-xs font-bold bg-black">
+                    MISSING EDGE CASE: User disconnected mid-flow?
+                </div>
+                <div class="absolute top-40 right-20 cyber-red border-2 border-dashed p-2 rotate-[3deg] text-xs font-bold bg-black">
+                    OVER-DESIGNED: Remove redundant navigation buttons
+                </div>
+                <div class="absolute bottom-20 left-1/4 cyber-red border-2 border-dashed p-2 rotate-[-1deg] text-xs font-bold bg-black">
+                    PRECISION GAP: Hierarchy is flat. Contrast needs 4:1 ratio.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h3 class="mono text-xs uppercase tracking-widest mb-12 text-white/40">Model Dossiers // 6 tested</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <div class="bg-zinc-900 border border-white/10 p-6 hover:border-mint-green transition-colors">
+                <div class="flex justify-between items-start mb-8">
+                    <h4 class="text-xl font-bold">Co-Pilot Think Deeper</h4>
+                    <span class="mono mint-green text-xl font-bold">5.0</span>
+                </div>
+                <p class="text-sm text-white/50 mb-6">Dominates in detailing and direction. Clean and cut logic.</p>
+                <div class="space-y-2 text-[10px] mono uppercase">
+                    <div class="flex justify-between"><span>Precision</span><span class="mint-green">98%</span></div>
+                    <div class="w-full bg-white/10 h-1"><div class="bg-mint-green h-1 w-[98%]"></div></div>
+                    <div class="flex justify-between mt-4"><span>Human Sync</span><span class="mint-green">High</span></div>
+                </div>
+            </div>
+
+            <div class="bg-zinc-900 border border-white/10 p-6 hover:border-mint-green transition-colors">
+                <div class="flex justify-between items-start mb-8">
+                    <h4 class="text-xl font-bold">ChatGPT 5.4</h4>
+                    <span class="mono mint-green text-xl font-bold">4.0</span>
+                </div>
+                <p class="text-sm text-white/50 mb-6">Gave clear steps but hit minor redirection walls.</p>
+                <div class="space-y-2 text-[10px] mono uppercase">
+                    <div class="flex justify-between"><span>Precision</span><span class="mint-green">82%</span></div>
+                    <div class="w-full bg-white/10 h-1"><div class="bg-mint-green h-1 w-[82%]"></div></div>
+                    <div class="flex justify-between mt-4"><span>Human Sync</span><span class="mint-green">Medium</span></div>
+                </div>
+            </div>
+
+            <div class="bg-zinc-900 border border-white/10 p-6 hover:border-cyber-red transition-colors">
+                <div class="flex justify-between items-start mb-8">
+                    <h4 class="text-xl font-bold">Perplexity</h4>
+                    <span class="mono text-red-500 text-xl font-bold">2.0</span>
+                </div>
+                <p class="text-sm text-white/50 mb-6">Hit hard limits. Required accounts to keep questioning.</p>
+                <div class="space-y-2 text-[10px] mono uppercase">
+                    <div class="flex justify-between"><span>Precision</span><span class="text-red-500">40%</span></div>
+                    <div class="w-full bg-white/10 h-1"><div class="bg-red-500 h-1 w-[40%]"></div></div>
+                    <div class="flex justify-between mt-4"><span>Human Sync</span><span class="text-red-500">Low</span></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>
